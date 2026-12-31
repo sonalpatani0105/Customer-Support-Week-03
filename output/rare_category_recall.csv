@@ -1,0 +1,5 @@
+Category,Normal TF-IDF Recall,Balanced TF-IDF Recall,DistilBERT Recall
+security_concern,0.007812,0.070312,0.03125
+users_access,0.310345,0.33908,0.3103448275862069
+account_billing,0.395122,0.404878,0.4
+attribution,0.425926,0.430556,0.42592592592592593
